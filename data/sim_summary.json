@@ -1,0 +1,1004 @@
+[
+ {
+  "n": 250,
+  "graphs": 8000,
+  "mean_M": 14.028625,
+  "sd_M": 1.2382436211356633,
+  "se_mean_M": 0.013843984547824192,
+  "min_M": 11,
+  "max_M": 24,
+  "mean_R": 10.618625,
+  "alpha_log_n": 19.828236884721555,
+  "b_n": 19.15999680955456,
+  "k_star": 15.750693119475159,
+  "M_counts": {
+   "11": 31,
+   "12": 621,
+   "13": 2211,
+   "14": 2632,
+   "15": 1603,
+   "16": 620,
+   "17": 216,
+   "18": 53,
+   "19": 10,
+   "20": 2,
+   "24": 1
+  },
+  "levels": [
+   {
+    "k": 12,
+    "freq_M_ge_k": 0.996125,
+    "mean_pairs_ge_k": 112.233625,
+    "EN_exact": 112.17488635826795
+   },
+   {
+    "k": 13,
+    "freq_M_ge_k": 0.9185,
+    "mean_pairs_ge_k": 35.8675,
+    "EN_exact": 35.865534016685544
+   },
+   {
+    "k": 14,
+    "freq_M_ge_k": 0.642125,
+    "mean_pairs_ge_k": 10.480125,
+    "EN_exact": 10.510484812459888
+   },
+   {
+    "k": 15,
+    "freq_M_ge_k": 0.313125,
+    "mean_pairs_ge_k": 2.796,
+    "EN_exact": 2.835886872599686
+   },
+   {
+    "k": 16,
+    "freq_M_ge_k": 0.11275,
+    "mean_pairs_ge_k": 0.69125,
+    "EN_exact": 0.7073933830279552
+   },
+   {
+    "k": 17,
+    "freq_M_ge_k": 0.03525,
+    "mean_pairs_ge_k": 0.1555,
+    "EN_exact": 0.16374424751392488
+   },
+   {
+    "k": 18,
+    "freq_M_ge_k": 0.00825,
+    "mean_pairs_ge_k": 0.033,
+    "EN_exact": 0.035292939445387764
+   },
+   {
+    "k": 19,
+    "freq_M_ge_k": 0.001625,
+    "mean_pairs_ge_k": 0.008875,
+    "EN_exact": 0.007105284845093328
+   }
+  ],
+  "profile": [
+   {
+    "d": 1,
+    "mean_pairs_observed": 761.99625,
+    "mean_pairs_exact": 762.084406179074
+   },
+   {
+    "d": 2,
+    "mean_pairs_observed": 2220.74075,
+    "mean_pairs_exact": 2220.5326900538894
+   },
+   {
+    "d": 3,
+    "mean_pairs_observed": 4145.794,
+    "mean_pairs_exact": 4145.866213928504
+   },
+   {
+    "d": 4,
+    "mean_pairs_observed": 5602.21975,
+    "mean_pairs_exact": 5603.260570700044
+   },
+   {
+    "d": 5,
+    "mean_pairs_observed": 5864.6235,
+    "mean_pairs_exact": 5866.436656364847
+   },
+   {
+    "d": 6,
+    "mean_pairs_observed": 4968.884875,
+    "mean_pairs_exact": 4969.080202180137
+   },
+   {
+    "d": 7,
+    "mean_pairs_observed": 3510.194375,
+    "mean_pairs_exact": 3509.9970962478365
+   },
+   {
+    "d": 8,
+    "mean_pairs_observed": 2115.18075,
+    "mean_pairs_exact": 2114.435204265983
+   },
+   {
+    "d": 9,
+    "mean_pairs_observed": 1105.7755,
+    "mean_pairs_exact": 1105.1795364300797
+   },
+   {
+    "d": 10,
+    "mean_pairs_observed": 509.03875,
+    "mean_pairs_exact": 508.1344089493658
+   },
+   {
+    "d": 11,
+    "mean_pairs_observed": 208.317875,
+    "mean_pairs_exact": 207.81812834196762
+   },
+   {
+    "d": 12,
+    "mean_pairs_observed": 76.366125,
+    "mean_pairs_exact": 76.30935234158241
+   },
+   {
+    "d": 13,
+    "mean_pairs_observed": 25.387375,
+    "mean_pairs_exact": 25.355049204225658
+   },
+   {
+    "d": 14,
+    "mean_pairs_observed": 7.684125,
+    "mean_pairs_exact": 7.674597939860202
+   },
+   {
+    "d": 15,
+    "mean_pairs_observed": 2.10475,
+    "mean_pairs_exact": 2.128493489571731
+   },
+   {
+    "d": 16,
+    "mean_pairs_observed": 0.53575,
+    "mean_pairs_exact": 0.5436491355140303
+   },
+   {
+    "d": 17,
+    "mean_pairs_observed": 0.1225,
+    "mean_pairs_exact": 0.1284513080685371
+   },
+   {
+    "d": 18,
+    "mean_pairs_observed": 0.024125,
+    "mean_pairs_exact": 0.028187654600294435
+   },
+   {
+    "d": 19,
+    "mean_pairs_observed": 0.0045,
+    "mean_pairs_exact": 0.0057653388447726
+   },
+   {
+    "d": 20,
+    "mean_pairs_observed": 0.002,
+    "mean_pairs_exact": 0.0011026212738831597
+   },
+   {
+    "d": 21,
+    "mean_pairs_observed": 0.00125,
+    "mean_pairs_exact": 0.0001977521022709474
+   },
+   {
+    "d": 22,
+    "mean_pairs_observed": 0.000625,
+    "mean_pairs_exact": 3.334664801425786e-05
+   },
+   {
+    "d": 23,
+    "mean_pairs_observed": 0.000375,
+    "mean_pairs_exact": 5.299845537720953e-06
+   },
+   {
+    "d": 24,
+    "mean_pairs_observed": 0.000125,
+    "mean_pairs_exact": 7.956292463932368e-07
+   }
+  ]
+ },
+ {
+  "n": 500,
+  "graphs": 4000,
+  "mean_M": 16.3135,
+  "sd_M": 1.2625831770896392,
+  "se_mean_M": 0.019963192875074913,
+  "min_M": 13,
+  "max_M": 22,
+  "mean_R": 12.25,
+  "alpha_log_n": 22.317412611322677,
+  "b_n": 21.602921671411583,
+  "k_star": 18.178007707444696,
+  "M_counts": {
+   "13": 8,
+   "14": 165,
+   "15": 923,
+   "16": 1296,
+   "17": 960,
+   "18": 446,
+   "19": 145,
+   "20": 45,
+   "21": 8,
+   "22": 4
+  },
+  "levels": [
+   {
+    "k": 15,
+    "freq_M_ge_k": 0.95675,
+    "mean_pairs_ge_k": 57.8905,
+    "EN_exact": 58.693189326891975
+   },
+   {
+    "k": 16,
+    "freq_M_ge_k": 0.726,
+    "mean_pairs_ge_k": 17.27275,
+    "EN_exact": 17.59209461916008
+   },
+   {
+    "k": 17,
+    "freq_M_ge_k": 0.402,
+    "mean_pairs_ge_k": 4.821,
+    "EN_exact": 4.915352451039005
+   },
+   {
+    "k": 18,
+    "freq_M_ge_k": 0.162,
+    "mean_pairs_ge_k": 1.242,
+    "EN_exact": 1.2844029389287104
+   },
+   {
+    "k": 19,
+    "freq_M_ge_k": 0.0505,
+    "mean_pairs_ge_k": 0.29175,
+    "EN_exact": 0.314808408709197
+   },
+   {
+    "k": 20,
+    "freq_M_ge_k": 0.01425,
+    "mean_pairs_ge_k": 0.0665,
+    "EN_exact": 0.07257305811731814
+   },
+   {
+    "k": 21,
+    "freq_M_ge_k": 0.003,
+    "mean_pairs_ge_k": 0.01325,
+    "EN_exact": 0.01577541641914694
+   },
+   {
+    "k": 22,
+    "freq_M_ge_k": 0.001,
+    "mean_pairs_ge_k": 0.002,
+    "EN_exact": 0.0032409364985202574
+   }
+  ],
+  "profile": [
+   {
+    "d": 1,
+    "mean_pairs_observed": 1697.23325,
+    "mean_pairs_exact": 1697.7058574976254
+   },
+   {
+    "d": 2,
+    "mean_pairs_observed": 5554.9985,
+    "mean_pairs_exact": 5559.043848974165
+   },
+   {
+    "d": 3,
+    "mean_pairs_observed": 11743.76625,
+    "mean_pairs_exact": 11753.927850550695
+   },
+   {
+    "d": 4,
+    "mean_pairs_observed": 18100.9295,
+    "mean_pairs_exact": 18113.968021106484
+   },
+   {
+    "d": 5,
+    "mean_pairs_observed": 21754.653,
+    "mean_pairs_exact": 21760.378965887867
+   },
+   {
+    "d": 6,
+    "mean_pairs_observed": 21277.6735,
+    "mean_pairs_exact": 21271.519874437297
+   },
+   {
+    "d": 7,
+    "mean_pairs_observed": 17446.8525,
+    "mean_pairs_exact": 17434.572990190558
+   },
+   {
+    "d": 8,
+    "mean_pairs_observed": 12260.20675,
+    "mean_pairs_exact": 12249.103360291767
+   },
+   {
+    "d": 9,
+    "mean_pairs_observed": 7510.111,
+    "mean_pairs_exact": 7503.542363571215
+   },
+   {
+    "d": 10,
+    "mean_pairs_observed": 4061.9725,
+    "mean_pairs_exact": 4062.248306243869
+   },
+   {
+    "d": 11,
+    "mean_pairs_observed": 1964.00575,
+    "mean_pairs_exact": 1965.0911173649874
+   },
+   {
+    "d": 12,
+    "mean_pairs_observed": 856.99075,
+    "mean_pairs_exact": 857.2009359733929
+   },
+   {
+    "d": 13,
+    "mean_pairs_observed": 339.89025,
+    "mean_pairs_exact": 339.7935092093021
+   },
+   {
+    "d": 14,
+    "mean_pairs_observed": 122.826,
+    "mean_pairs_exact": 123.2098093738683
+   },
+   {
+    "d": 15,
+    "mean_pairs_observed": 40.61775,
+    "mean_pairs_exact": 41.101094707731896
+   },
+   {
+    "d": 16,
+    "mean_pairs_observed": 12.45175,
+    "mean_pairs_exact": 12.676742168121073
+   },
+   {
+    "d": 17,
+    "mean_pairs_observed": 3.579,
+    "mean_pairs_exact": 3.6309495121102944
+   },
+   {
+    "d": 18,
+    "mean_pairs_observed": 0.95025,
+    "mean_pairs_exact": 0.9695945302195134
+   },
+   {
+    "d": 19,
+    "mean_pairs_observed": 0.22525,
+    "mean_pairs_exact": 0.2422353505918789
+   },
+   {
+    "d": 20,
+    "mean_pairs_observed": 0.05325,
+    "mean_pairs_exact": 0.0567976416981712
+   },
+   {
+    "d": 21,
+    "mean_pairs_observed": 0.01125,
+    "mean_pairs_exact": 0.012534479920626682
+   },
+   {
+    "d": 22,
+    "mean_pairs_observed": 0.002,
+    "mean_pairs_exact": 0.0026103037183124304
+   }
+  ]
+ },
+ {
+  "n": 1000,
+  "graphs": 2000,
+  "mean_M": 18.6635,
+  "sd_M": 1.3061855956965698,
+  "se_mean_M": 0.029207197832085866,
+  "min_M": 15,
+  "max_M": 25,
+  "mean_R": 13.905,
+  "alpha_log_n": 24.806588337923802,
+  "b_n": 24.050742293988094,
+  "k_star": 20.61258177002751,
+  "M_counts": {
+   "15": 1,
+   "16": 36,
+   "17": 318,
+   "18": 615,
+   "19": 579,
+   "20": 297,
+   "21": 96,
+   "22": 38,
+   "23": 15,
+   "24": 3,
+   "25": 2
+  },
+  "levels": [
+   {
+    "k": 17,
+    "freq_M_ge_k": 0.9815,
+    "mean_pairs_ge_k": 97.063,
+    "EN_exact": 97.34436643368863
+   },
+   {
+    "k": 18,
+    "freq_M_ge_k": 0.8225,
+    "mean_pairs_ge_k": 30.368,
+    "EN_exact": 29.689817863672495
+   },
+   {
+    "k": 19,
+    "freq_M_ge_k": 0.515,
+    "mean_pairs_ge_k": 9.133,
+    "EN_exact": 8.518338722887176
+   },
+   {
+    "k": 20,
+    "freq_M_ge_k": 0.2255,
+    "mean_pairs_ge_k": 2.5955,
+    "EN_exact": 2.3050509935163235
+   },
+   {
+    "k": 21,
+    "freq_M_ge_k": 0.077,
+    "mean_pairs_ge_k": 0.699,
+    "EN_exact": 0.5896958724051803
+   },
+   {
+    "k": 22,
+    "freq_M_ge_k": 0.029,
+    "mean_pairs_ge_k": 0.185,
+    "EN_exact": 0.14294348194741668
+   },
+   {
+    "k": 23,
+    "freq_M_ge_k": 0.01,
+    "mean_pairs_ge_k": 0.047,
+    "EN_exact": 0.03289925751331834
+   },
+   {
+    "k": 24,
+    "freq_M_ge_k": 0.0025,
+    "mean_pairs_ge_k": 0.0095,
+    "EN_exact": 0.007203214863488213
+   }
+  ],
+  "profile": [
+   {
+    "d": 1,
+    "mean_pairs_observed": 3741.3735,
+    "mean_pairs_exact": 3742.2354302751482
+   },
+   {
+    "d": 2,
+    "mean_pairs_observed": 13585.6785,
+    "mean_pairs_exact": 13593.34262393642
+   },
+   {
+    "d": 3,
+    "mean_pairs_observed": 32035.625,
+    "mean_pairs_exact": 32062.67284313473
+   },
+   {
+    "d": 4,
+    "mean_pairs_observed": 55352.23,
+    "mean_pairs_exact": 55395.7012063603
+   },
+   {
+    "d": 5,
+    "mean_pairs_observed": 74910.469,
+    "mean_pairs_exact": 74941.34548313217
+   },
+   {
+    "d": 6,
+    "mean_pairs_observed": 82840.5745,
+    "mean_pairs_exact": 82838.32845753312
+   },
+   {
+    "d": 7,
+    "mean_pairs_observed": 77134.9155,
+    "mean_pairs_exact": 77068.77075957585
+   },
+   {
+    "d": 8,
+    "mean_pairs_observed": 61778.1215,
+    "mean_pairs_exact": 61681.869280959494
+   },
+   {
+    "d": 9,
+    "mean_pairs_observed": 43257.774,
+    "mean_pairs_exact": 43188.749744033725
+   },
+   {
+    "d": 10,
+    "mean_pairs_observed": 26828.9625,
+    "mean_pairs_exact": 26811.039377234385
+   },
+   {
+    "d": 11,
+    "mean_pairs_observed": 14893.832,
+    "mean_pairs_exact": 14917.710999932351
+   },
+   {
+    "d": 12,
+    "mean_pairs_observed": 7466.6225,
+    "mean_pairs_exact": 7506.716379131344
+   },
+   {
+    "d": 13,
+    "mean_pairs_observed": 3404.786,
+    "mean_pairs_exact": 3442.381023572275
+   },
+   {
+    "d": 14,
+    "mean_pairs_observed": 1424.673,
+    "mean_pairs_exact": 1447.9480371595787
+   },
+   {
+    "d": 15,
+    "mean_pairs_observed": 549.6975,
+    "mean_pairs_exact": 561.7921798079664
+   },
+   {
+    "d": 16,
+    "mean_pairs_observed": 197.602,
+    "mean_pairs_exact": 202.05180778744463
+   },
+   {
+    "d": 17,
+    "mean_pairs_observed": 66.695,
+    "mean_pairs_exact": 67.65454857001615
+   },
+   {
+    "d": 18,
+    "mean_pairs_observed": 21.235,
+    "mean_pairs_exact": 21.17147914078532
+   },
+   {
+    "d": 19,
+    "mean_pairs_observed": 6.5375,
+    "mean_pairs_exact": 6.213287729370853
+   },
+   {
+    "d": 20,
+    "mean_pairs_observed": 1.8965,
+    "mean_pairs_exact": 1.715355121111143
+   },
+   {
+    "d": 21,
+    "mean_pairs_observed": 0.514,
+    "mean_pairs_exact": 0.4467523904577636
+   },
+   {
+    "d": 22,
+    "mean_pairs_observed": 0.138,
+    "mean_pairs_exact": 0.11004422443409834
+   },
+   {
+    "d": 23,
+    "mean_pairs_observed": 0.0375,
+    "mean_pairs_exact": 0.02569604264983013
+   },
+   {
+    "d": 24,
+    "mean_pairs_observed": 0.008,
+    "mean_pairs_exact": 0.005700210026493523
+   },
+   {
+    "d": 25,
+    "mean_pairs_observed": 0.0015,
+    "mean_pairs_exact": 0.001203633125696694
+   }
+  ]
+ },
+ {
+  "n": 2000,
+  "graphs": 400,
+  "mean_M": 20.95,
+  "sd_M": 1.2734024833931255,
+  "se_mean_M": 0.06367012416965627,
+  "min_M": 18,
+  "max_M": 25,
+  "mean_R": 15.7375,
+  "alpha_log_n": 27.295764064524924,
+  "b_n": 26.502520717885496,
+  "k_star": 23.059524619385492,
+  "M_counts": {
+   "18": 1,
+   "19": 44,
+   "20": 114,
+   "21": 119,
+   "22": 75,
+   "23": 34,
+   "24": 10,
+   "25": 3
+  },
+  "levels": [
+   {
+    "k": 20,
+    "freq_M_ge_k": 0.8875,
+    "mean_pairs_ge_k": 48.49,
+    "EN_exact": 50.39017742391426
+   },
+   {
+    "k": 21,
+    "freq_M_ge_k": 0.6025,
+    "mean_pairs_ge_k": 13.605,
+    "EN_exact": 14.76026676234277
+   },
+   {
+    "k": 22,
+    "freq_M_ge_k": 0.305,
+    "mean_pairs_ge_k": 3.485,
+    "EN_exact": 4.104256500572911
+   },
+   {
+    "k": 23,
+    "freq_M_ge_k": 0.1175,
+    "mean_pairs_ge_k": 0.7125,
+    "EN_exact": 1.085496512550994
+   },
+   {
+    "k": 24,
+    "freq_M_ge_k": 0.0325,
+    "mean_pairs_ge_k": 0.085,
+    "EN_exact": 0.2735765762128898
+   },
+   {
+    "k": 25,
+    "freq_M_ge_k": 0.0075,
+    "mean_pairs_ge_k": 0.0125,
+    "EN_exact": 0.06581651860799938
+   },
+   {
+    "k": 26,
+    "freq_M_ge_k": 0.0,
+    "mean_pairs_ge_k": 0.0,
+    "EN_exact": 0.015138960344790307
+   },
+   {
+    "k": 27,
+    "freq_M_ge_k": 0.0,
+    "mean_pairs_ge_k": 0.0,
+    "EN_exact": 0.0033343933612716994
+   }
+  ],
+  "profile": [
+   {
+    "d": 1,
+    "mean_pairs_observed": 8180.7975,
+    "mean_pairs_exact": 8177.868103610352
+   },
+   {
+    "d": 2,
+    "mean_pairs_observed": 32662.0325,
+    "mean_pairs_exact": 32616.546389109222
+   },
+   {
+    "d": 3,
+    "mean_pairs_observed": 85079.9225,
+    "mean_pairs_exact": 84829.30242071883
+   },
+   {
+    "d": 4,
+    "mean_pairs_observed": 162863.26,
+    "mean_pairs_exact": 162208.75728028105
+   },
+   {
+    "d": 5,
+    "mean_pairs_observed": 244837.78,
+    "mean_pairs_exact": 243683.6819792753
+   },
+   {
+    "d": 6,
+    "mean_pairs_observed": 301354.615,
+    "mean_pairs_exact": 300033.65524082026
+   },
+   {
+    "d": 7,
+    "mean_pairs_observed": 312762.255,
+    "mean_pairs_exact": 311799.28669500106
+   },
+   {
+    "d": 8,
+    "mean_pairs_observed": 279736.455,
+    "mean_pairs_exact": 279481.1176174915
+   },
+   {
+    "d": 9,
+    "mean_pairs_observed": 219230.91,
+    "mean_pairs_exact": 219701.92144272145
+   },
+   {
+    "d": 10,
+    "mean_pairs_observed": 152513.39,
+    "mean_pairs_exact": 153481.3897323719
+   },
+   {
+    "d": 11,
+    "mean_pairs_observed": 95264.225,
+    "mean_pairs_exact": 96312.50846774167
+   },
+   {
+    "d": 12,
+    "mean_pairs_observed": 53905.4025,
+    "mean_pairs_exact": 54775.242741413655
+   },
+   {
+    "d": 13,
+    "mean_pairs_observed": 27833.4325,
+    "mean_pairs_exact": 28446.16264414095
+   },
+   {
+    "d": 14,
+    "mean_pairs_observed": 13204.6625,
+    "mean_pairs_exact": 13576.587700190978
+   },
+   {
+    "d": 15,
+    "mean_pairs_observed": 5800.21,
+    "mean_pairs_exact": 5988.227333006736
+   },
+   {
+    "d": 16,
+    "mean_pairs_observed": 2374.865,
+    "mean_pairs_exact": 2452.759973558439
+   },
+   {
+    "d": 17,
+    "mean_pairs_observed": 909.29,
+    "mean_pairs_exact": 936.9561311309164
+   },
+   {
+    "d": 18,
+    "mean_pairs_observed": 326.8625,
+    "mean_pairs_exact": 335.07450465193654
+   },
+   {
+    "d": 19,
+    "mean_pairs_observed": 111.1425,
+    "mean_pairs_exact": 112.56342533869761
+   },
+   {
+    "d": 20,
+    "mean_pairs_observed": 34.885,
+    "mean_pairs_exact": 35.629910661571486
+   },
+   {
+    "d": 21,
+    "mean_pairs_observed": 10.12,
+    "mean_pairs_exact": 10.65601026176986
+   },
+   {
+    "d": 22,
+    "mean_pairs_observed": 2.7725,
+    "mean_pairs_exact": 3.0187599880219165
+   },
+   {
+    "d": 23,
+    "mean_pairs_observed": 0.6275,
+    "mean_pairs_exact": 0.8119199363381043
+   },
+   {
+    "d": 24,
+    "mean_pairs_observed": 0.0725,
+    "mean_pairs_exact": 0.2077600576048904
+   },
+   {
+    "d": 25,
+    "mean_pairs_observed": 0.0125,
+    "mean_pairs_exact": 0.05067755826320907
+   }
+  ]
+ },
+ {
+  "n": 4000,
+  "graphs": 120,
+  "mean_M": 23.358333333333334,
+  "sd_M": 1.1286627272222327,
+  "se_mean_M": 0.10303233925248616,
+  "min_M": 21,
+  "max_M": 28,
+  "mean_R": 17.133333333333333,
+  "alpha_log_n": 29.784939791126046,
+  "b_n": 28.957565125615524,
+  "k_star": 25.504906135959267,
+  "M_counts": {
+   "21": 3,
+   "22": 20,
+   "23": 51,
+   "24": 30,
+   "25": 11,
+   "26": 4,
+   "28": 1
+  },
+  "levels": [
+   {
+    "k": 22,
+    "freq_M_ge_k": 0.975,
+    "mean_pairs_ge_k": 84.66666666666667,
+    "EN_exact": 85.87998083061449
+   },
+   {
+    "k": 23,
+    "freq_M_ge_k": 0.8083333333333333,
+    "mean_pairs_ge_k": 25.933333333333334,
+    "EN_exact": 25.577554442675854
+   },
+   {
+    "k": 24,
+    "freq_M_ge_k": 0.38333333333333336,
+    "mean_pairs_ge_k": 7.625,
+    "EN_exact": 7.268589019454697
+   },
+   {
+    "k": 25,
+    "freq_M_ge_k": 0.13333333333333333,
+    "mean_pairs_ge_k": 2.3583333333333334,
+    "EN_exact": 1.9741885017348404
+   },
+   {
+    "k": 26,
+    "freq_M_ge_k": 0.041666666666666664,
+    "mean_pairs_ge_k": 0.8666666666666667,
+    "EN_exact": 0.5132771384241996
+   },
+   {
+    "k": 27,
+    "freq_M_ge_k": 0.008333333333333333,
+    "mean_pairs_ge_k": 0.275,
+    "EN_exact": 0.12793076676042364
+   },
+   {
+    "k": 28,
+    "freq_M_ge_k": 0.008333333333333333,
+    "mean_pairs_ge_k": 0.05,
+    "EN_exact": 0.030609328301311325
+   },
+   {
+    "k": 29,
+    "freq_M_ge_k": 0.0,
+    "mean_pairs_ge_k": 0.0,
+    "EN_exact": 0.007039605433478782
+   }
+  ],
+  "profile": [
+   {
+    "d": 1,
+    "mean_pairs_observed": 17756.116666666665,
+    "mean_pairs_exact": 17742.28059959039
+   },
+   {
+    "d": 2,
+    "mean_pairs_observed": 77238.975,
+    "mean_pairs_exact": 77052.44618305471
+   },
+   {
+    "d": 3,
+    "mean_pairs_observed": 219827.425,
+    "mean_pairs_exact": 218922.24287296738
+   },
+   {
+    "d": 4,
+    "mean_pairs_observed": 461022.5833333333,
+    "mean_pairs_exact": 458631.3967454042
+   },
+   {
+    "d": 5,
+    "mean_pairs_observed": 761135.5333333333,
+    "mean_pairs_exact": 756803.5887918351
+   },
+   {
+    "d": 6,
+    "mean_pairs_observed": 1031591.4583333334,
+    "mean_pairs_exact": 1025921.8649866525
+   },
+   {
+    "d": 7,
+    "mean_pairs_observed": 1182172.4,
+    "mean_pairs_exact": 1176373.563597137
+   },
+   {
+    "d": 8,
+    "mean_pairs_observed": 1170045.3083333333,
+    "mean_pairs_exact": 1165786.3990175128
+   },
+   {
+    "d": 9,
+    "mean_pairs_observed": 1016582.125,
+    "mean_pairs_exact": 1015103.9976060705
+   },
+   {
+    "d": 10,
+    "mean_pairs_observed": 785192.0166666667,
+    "mean_pairs_exact": 786879.3128664705
+   },
+   {
+    "d": 11,
+    "mean_pairs_observed": 544504.925,
+    "mean_pairs_exact": 548826.2330054234
+   },
+   {
+    "d": 12,
+    "mean_pairs_observed": 341961.63333333336,
+    "mean_pairs_exact": 347475.4966139741
+   },
+   {
+    "d": 13,
+    "mean_pairs_observed": 196148.98333333334,
+    "mean_pairs_exact": 201190.5270221591
+   },
+   {
+    "d": 14,
+    "mean_pairs_observed": 103396.43333333333,
+    "mean_pairs_exact": 107212.80450490276
+   },
+   {
+    "d": 15,
+    "mean_pairs_observed": 50482.825,
+    "mean_pairs_exact": 52872.48479641366
+   },
+   {
+    "d": 16,
+    "mean_pairs_observed": 22949.275,
+    "mean_pairs_exact": 24246.145394295465
+   },
+   {
+    "d": 17,
+    "mean_pairs_observed": 9779.508333333333,
+    "mean_pairs_exact": 10383.019745149553
+   },
+   {
+    "d": 18,
+    "mean_pairs_observed": 3922.925,
+    "mean_pairs_exact": 4167.779745411546
+   },
+   {
+    "d": 19,
+    "mean_pairs_observed": 1485.8916666666667,
+    "mean_pairs_exact": 1573.4214461802524
+   },
+   {
+    "d": 20,
+    "mean_pairs_observed": 536.2666666666667,
+    "mean_pairs_exact": 560.3469165413477
+   },
+   {
+    "d": 21,
+    "mean_pairs_observed": 182.725,
+    "mean_pairs_exact": 188.7675620210175
+   },
+   {
+    "d": 22,
+    "mean_pairs_observed": 58.733333333333334,
+    "mean_pairs_exact": 60.30242638793863
+   },
+   {
+    "d": 23,
+    "mean_pairs_observed": 18.308333333333334,
+    "mean_pairs_exact": 18.308965423221156
+   },
+   {
+    "d": 24,
+    "mean_pairs_observed": 5.266666666666667,
+    "mean_pairs_exact": 5.294400517719857
+   },
+   {
+    "d": 25,
+    "mean_pairs_observed": 1.4916666666666667,
+    "mean_pairs_exact": 1.4609113633106408
+   },
+   {
+    "d": 26,
+    "mean_pairs_observed": 0.5916666666666667,
+    "mean_pairs_exact": 0.385346371663776
+   },
+   {
+    "d": 27,
+    "mean_pairs_observed": 0.225,
+    "mean_pairs_exact": 0.09732143845911231
+   },
+   {
+    "d": 28,
+    "mean_pairs_observed": 0.05,
+    "mean_pairs_exact": 0.023569722867832543
+   }
+  ]
+ }
+]

@@ -1,0 +1,24 @@
+alpha* = 3.59112147666862   1/(2 log alpha*) = 0.391094147   C_* = 0.0110396527896   5 - alpha* log 4 = 0.0216485
+
+exact values, small n:  P(M_n = n-1) = E N_{n,n-1} = n/(2 (n-1)!)
+  n=2  E N_{n,k}, k=1..1: 1
+  n=3  E N_{n,k}, k=1..2: 3, 3/4
+  n=4  E N_{n,k}, k=1..3: 6, 7/3, 1/3
+  n=5  E N_{n,k}, k=1..4: 10, 115/24, 55/48, 5/48
+  n=6  E N_{n,k}, k=1..5: 15, 163/20, 101/40, 2/5, 1/40
+  n=7  E N_{n,k}, k=1..6: 21, 497/40, 1631/360, 1379/1440, 77/720, 7/1440
+  n=8  E N_{n,k}, k=1..7: 28, 617/35, 454/63, 2311/1260, 39/140, 29/1260, 1/1260
+
+E N_{n,k} at k = ceil(b_n) against C_* alpha^{-(k-b_n)}
+  n=10^2  b_n=15.9405  k=16  E N=3.968659e-03  limit form=1.023043e-02  ratio=0.3879   mean S_n - alpha log n=-4.9588  exp(-(k-mean)^2/(2 var))=0.3196
+  n=10^3  b_n=24.0507  k=25  E N=1.503005e-03  limit form=3.280190e-03  ratio=0.4582   mean S_n - alpha log n=-5.0570  exp(-(k-mean)^2/(2 var))=0.4365
+  n=10^4  b_n=32.2071  k=33  E N=2.459427e-03  limit form=4.005994e-03  ratio=0.6139   mean S_n - alpha log n=-5.0670  exp(-(k-mean)^2/(2 var))=0.6060
+  n=10^5  b_n=40.3887  k=41  E N=3.625821e-03  limit form=5.052845e-03  ratio=0.7176   mean S_n - alpha log n=-5.0680  exp(-(k-mean)^2/(2 var))=0.7142
+  n=10^6  b_n=48.5862  k=49  E N=5.136096e-03  limit form=6.504682e-03  ratio=0.7896   mean S_n - alpha log n=-5.0681  exp(-(k-mean)^2/(2 var))=0.7869
+
+simulation sizes: levels k with E N_{n,k} near 1/2
+  n=250  alpha log n=19.828  b_n=19.160  largest k with E N >= 1/2: 16
+  n=500  alpha log n=22.317  b_n=21.603  largest k with E N >= 1/2: 18
+  n=1000  alpha log n=24.807  b_n=24.051  largest k with E N >= 1/2: 21
+  n=2000  alpha log n=27.296  b_n=26.503  largest k with E N >= 1/2: 23
+  n=4000  alpha log n=29.785  b_n=28.958  largest k with E N >= 1/2: 26

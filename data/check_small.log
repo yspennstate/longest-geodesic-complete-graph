@@ -1,0 +1,20 @@
+recursive trees, n=2: profile and pair formula agree with the enumeration of 1 trees
+recursive trees, n=3: profile and pair formula agree with the enumeration of 2 trees
+recursive trees, n=4: profile and pair formula agree with the enumeration of 6 trees
+recursive trees, n=5: profile and pair formula agree with the enumeration of 24 trees
+recursive trees, n=6: profile and pair formula agree with the enumeration of 120 trees
+recursive trees, n=7: profile and pair formula agree with the enumeration of 720 trees
+recursive trees, n=8: profile and pair formula agree with the enumeration of 5040 trees
+K_3, 100000 graphs: P(M=n-1) exact 0.75000, estimate 0.74940 (s.e. 0.00137)
+      E N_{n,k} exact:    3.0000 0.7500
+      E N_{n,k} estimate: 3.0000 0.7494
+K_4, 100000 graphs: P(M=n-1) exact 0.33333, estimate 0.33263 (s.e. 0.00149)
+      E N_{n,k} exact:    6.0000 2.3333 0.3333
+      E N_{n,k} estimate: 6.0000 2.3351 0.3326
+K_5, 100000 graphs: P(M=n-1) exact 0.10417, estimate 0.10504 (s.e. 0.00097)
+      E N_{n,k} exact:    10.0000 4.7917 1.1458 0.1042
+      E N_{n,k} estimate: 10.0000 4.7923 1.1493 0.1050
+K_6, 100000 graphs: P(M=n-1) exact 0.02500, estimate 0.02484 (s.e. 0.00049)
+      E N_{n,k} exact:    15.0000 8.1500 2.5250 0.4000 0.0250
+      E N_{n,k} estimate: 15.0000 8.1505 2.5266 0.4008 0.0248
+rc=0

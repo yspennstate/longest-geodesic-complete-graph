@@ -1,0 +1,50 @@
+n=250 graphs=8000  M: mean 14.029 (s.e. 0.014) sd 1.238 range 11..24   R: mean 10.619   alpha log n 19.83  b_n 19.16  k* 15.75  mean M - k* -1.72
+    k=12  freq(M>=k)=0.9961  mean pairs>=k: observed 112.2336  exact 112.1749
+    k=13  freq(M>=k)=0.9185  mean pairs>=k: observed 35.8675  exact 35.8655
+    k=14  freq(M>=k)=0.6421  mean pairs>=k: observed 10.4801  exact 10.5105
+    k=15  freq(M>=k)=0.3131  mean pairs>=k: observed 2.7960  exact 2.8359
+    k=16  freq(M>=k)=0.1128  mean pairs>=k: observed 0.6913  exact 0.7074
+    k=17  freq(M>=k)=0.0352  mean pairs>=k: observed 0.1555  exact 0.1637
+    k=18  freq(M>=k)=0.0083  mean pairs>=k: observed 0.0330  exact 0.0353
+    k=19  freq(M>=k)=0.0016  mean pairs>=k: observed 0.0089  exact 0.0071
+    hopcounts holding at least one per cent of the pairs: largest relative difference between the observed and the exact mean 0.0018
+n=500 graphs=4000  M: mean 16.314 (s.e. 0.020) sd 1.263 range 13..22   R: mean 12.250   alpha log n 22.32  b_n 21.60  k* 18.18  mean M - k* -1.86
+    k=15  freq(M>=k)=0.9567  mean pairs>=k: observed 57.8905  exact 58.6932
+    k=16  freq(M>=k)=0.7260  mean pairs>=k: observed 17.2727  exact 17.5921
+    k=17  freq(M>=k)=0.4020  mean pairs>=k: observed 4.8210  exact 4.9154
+    k=18  freq(M>=k)=0.1620  mean pairs>=k: observed 1.2420  exact 1.2844
+    k=19  freq(M>=k)=0.0505  mean pairs>=k: observed 0.2918  exact 0.3148
+    k=20  freq(M>=k)=0.0143  mean pairs>=k: observed 0.0665  exact 0.0726
+    k=21  freq(M>=k)=0.0030  mean pairs>=k: observed 0.0132  exact 0.0158
+    k=22  freq(M>=k)=0.0010  mean pairs>=k: observed 0.0020  exact 0.0032
+    hopcounts holding at least one per cent of the pairs: largest relative difference between the observed and the exact mean 0.0009
+n=1000 graphs=2000  M: mean 18.663 (s.e. 0.029) sd 1.306 range 15..25   R: mean 13.905   alpha log n 24.81  b_n 24.05  k* 20.61  mean M - k* -1.95
+    k=17  freq(M>=k)=0.9815  mean pairs>=k: observed 97.0630  exact 97.3444
+    k=18  freq(M>=k)=0.8225  mean pairs>=k: observed 30.3680  exact 29.6898
+    k=19  freq(M>=k)=0.5150  mean pairs>=k: observed 9.1330  exact 8.5183
+    k=20  freq(M>=k)=0.2255  mean pairs>=k: observed 2.5955  exact 2.3051
+    k=21  freq(M>=k)=0.0770  mean pairs>=k: observed 0.6990  exact 0.5897
+    k=22  freq(M>=k)=0.0290  mean pairs>=k: observed 0.1850  exact 0.1429
+    k=23  freq(M>=k)=0.0100  mean pairs>=k: observed 0.0470  exact 0.0329
+    k=24  freq(M>=k)=0.0025  mean pairs>=k: observed 0.0095  exact 0.0072
+    hopcounts holding at least one per cent of the pairs: largest relative difference between the observed and the exact mean 0.0053
+n=2000 graphs=400  M: mean 20.950 (s.e. 0.064) sd 1.273 range 18..25   R: mean 15.738   alpha log n 27.30  b_n 26.50  k* 23.06  mean M - k* -2.11
+    k=20  freq(M>=k)=0.8875  mean pairs>=k: observed 48.4900  exact 50.3902
+    k=21  freq(M>=k)=0.6025  mean pairs>=k: observed 13.6050  exact 14.7603
+    k=22  freq(M>=k)=0.3050  mean pairs>=k: observed 3.4850  exact 4.1043
+    k=23  freq(M>=k)=0.1175  mean pairs>=k: observed 0.7125  exact 1.0855
+    k=24  freq(M>=k)=0.0325  mean pairs>=k: observed 0.0850  exact 0.2736
+    k=25  freq(M>=k)=0.0075  mean pairs>=k: observed 0.0125  exact 0.0658
+    k=26  freq(M>=k)=0.0000  mean pairs>=k: observed 0.0000  exact 0.0151
+    k=27  freq(M>=k)=0.0000  mean pairs>=k: observed 0.0000  exact 0.0033
+    hopcounts holding at least one per cent of the pairs: largest relative difference between the observed and the exact mean 0.0215
+n=4000 graphs=120  M: mean 23.358 (s.e. 0.103) sd 1.129 range 21..28   R: mean 17.133   alpha log n 29.78  b_n 28.96  k* 25.50  mean M - k* -2.15
+    k=22  freq(M>=k)=0.9750  mean pairs>=k: observed 84.6667  exact 85.8800
+    k=23  freq(M>=k)=0.8083  mean pairs>=k: observed 25.9333  exact 25.5776
+    k=24  freq(M>=k)=0.3833  mean pairs>=k: observed 7.6250  exact 7.2686
+    k=25  freq(M>=k)=0.1333  mean pairs>=k: observed 2.3583  exact 1.9742
+    k=26  freq(M>=k)=0.0417  mean pairs>=k: observed 0.8667  exact 0.5133
+    k=27  freq(M>=k)=0.0083  mean pairs>=k: observed 0.2750  exact 0.1279
+    k=28  freq(M>=k)=0.0083  mean pairs>=k: observed 0.0500  exact 0.0306
+    k=29  freq(M>=k)=0.0000  mean pairs>=k: observed 0.0000  exact 0.0070
+    hopcounts holding at least one per cent of the pairs: largest relative difference between the observed and the exact mean 0.0356
