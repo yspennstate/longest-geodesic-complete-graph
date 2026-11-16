@@ -26,6 +26,17 @@ proofs, and a third agent checked the arguments. In November 2026 a Claude Fable
 again, wrote and ran the programs and prepared the manuscript. These checks are not peer review. The author directed
 the work and is responsible for the content of the paper and for decisions concerning its dissemination.
 
+The results rest on the work of others. Addario-Berry, Broutin and Lugosi~\cite{ABL} proved that $M_n/\log n$
+converges to $\as$ and gave the bounds~\eqref{eq:ABL}, and the question answered in part here is van der
+Hofstad's~\cite[Open Problem~3.1]{vdH}. The identification of the minimum-weight tree from a vertex with a random
+recursive tree is taken from van der Hofstad, Hooghiemstra and Van Mieghem~\cite{vdHHVM}. The expected profile of that tree is
+classical~\cite{SM,FHN}, and the depth of a uniform vertex as a sum of independent indicators is due to
+Devroye~\cite{Devroye88}. The local estimates use the
+asymptotics of the Stirling numbers of the first kind of Moser and Wyman~\cite{MW} and of Hwang~\cite{Hwang}. These
+results are theirs. The new steps are the first-moment computation that keeps the factor $(\log n)^{-1/2}$ of the local
+limit theorem, which gives Theorems~\ref{thm:upper} and~\ref{thm:first}, the lower bound on the second moment in
+Proposition~\ref{prop:second}, and the exact formula of Proposition~\ref{prop:top}.
+
 \section*{Code and data availability}
 Programs and outputs:\\
 \url{https://github.com/yspennstate/longest-geodesic-complete-graph}.
