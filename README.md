@@ -24,7 +24,7 @@ log log n; a matching lower bound is not obtained, and the question stays open o
 
 ## Files
 
-- `longest_geodesic.pdf`, `longest_geodesic.tex`, `sec_*.tex`, `tail.tex`, `bib_*.tex`: the paper.
+- [`longest_geodesic.pdf`](longest_geodesic.pdf), `longest_geodesic.tex`, `sec_*.tex`, `tail.tex`, `bib_*.tex`: the paper.
 - `code/first_moment.py`: exact expected number of pairs at hopcount at least k, the ratios quoted after Theorem 2
   and the levels used in Tables 1 and 2 (`python first_moment.py data/first_moment.json`).
 - `code/check_small.py`: enumeration of recursive trees with at most 8 vertices and Monte Carlo on K_3,...,K_6
